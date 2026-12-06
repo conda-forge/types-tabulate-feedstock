@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.0.20261006"
+  version: "0.10.0.20261206"
 
 package:
   name: types-tabulate
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-tabulate/types_tabulate-${{ version }}.tar.gz
-  sha256: 505bb455e337e85f2cf1dfa56c25322ef70059f095673861114444fae3e9e8d7
+  sha256: 5dcd1ccf0726c91a9154bee10397a6cc1b2b1a17644009bd668231269a3ee6a1
 
 build:
   number: 0
